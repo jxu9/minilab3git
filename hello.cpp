@@ -5,7 +5,7 @@
 using namespace std;
 
 int main () {
-  cout << "Hello mybranch" << endl;
+  cout << "Main branch edit" << endl;
 
   MyClass a(5);
   cout << a.getX() << endl;
